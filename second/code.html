@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ja"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Stitch Profile - Stitch Fan Site</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#006AB3",
+            "background-light": "#F7F9FC",
+            "background-dark": "#0f1a23",
+            "accent-pink": "#E63C91",
+            "accent-red": "#D93B3B",
+          },
+          fontFamily: {
+            "display": ["Plus Jakarta Sans", "Noto Sans JP", "sans-serif"]
+          },
+          borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 w-full bg-white/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200 dark:border-gray-700 py-3">
+<div class="flex items-center gap-4 text-[#111518] dark:text-white">
+<div class="size-8 text-primary">
+<svg fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm3.5 5c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5-1.5-.67-1.5-1.5.67-1.5 1.5-1.5zm-7 0c.83 0 1.5.67 1.5 1.5S9.33 10 8.5 10 7 9.33 7 8.5 7.67 7 8.5 7zm3.5 10.5c-2.33 0-4.31-1.46-5.11-3.5h10.22c-.8 2.04-2.78 3.5-5.11 3.5z"></path></svg>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em] text-gray-900 dark:text-white">Stitch Fan Site</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end items-center gap-8">
+<nav class="flex items-center gap-9">
+<a class="text-sm font-medium leading-normal text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Home</a>
+<a aria-current="page" class="text-sm font-bold leading-normal text-primary" href="#">Profile</a>
+<a class="text-sm font-medium leading-normal text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Works</a>
+<a class="text-sm font-medium leading-normal text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Merchandise</a>
+</nav>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-6 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:opacity-90 transition-opacity">
+<span class="truncate">Login</span>
+</button>
+</div>
+<button class="md:hidden p-2 rounded-md text-gray-600 dark:text-gray-300">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-1 px-4 py-8 sm:px-6 lg:px-8">
+<div class="max-w-7xl mx-auto flex flex-col gap-8">
+<!-- HeaderImage -->
+<div class="w-full @container">
+<div class="bg-cover bg-center flex flex-col justify-end overflow-hidden rounded-xl min-h-[400px]" data-alt="A vibrant illustration of Stitch happily playing a ukulele on a Hawaiian beach" style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0) 40%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuCsYftlHPRdkOlZHy1WRuN48OzwlMeIfSTOFlhF7UrXA8OHPOjXW75tj3xnRPou0VtlV8tfWWhWaPKO8z-T8LcoU-AHpUefjZgwa6vjx2euxmP-T-XQxajDpUI0hPDilkzKdk83sU00uVzmUJU0WatqetrMmArXide-mBWiLqpzeYl1k1x0lpQXIgW76rFwXemq6KHVOlzVbOrLRWtaQJHG5g5yepjMxR7JcA7tuT-WlmGNM8jE3m1SDoiji5mpp5hjgBKnf1cEwoA1");'>
+<div class="flex p-6 md:p-10">
+<h1 class="text-white tracking-light text-4xl md:text-5xl font-extrabold leading-tight">スティッチのプロフィール</h1>
+</div>
+</div>
+</div>
+<!-- Two-Column Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Left Column -->
+<div class="lg:col-span-2 flex flex-col gap-8">
+<!-- ListItem: Birth Story -->
+<div class="bg-white dark:bg-background-dark/50 rounded-xl shadow-sm overflow-hidden">
+<div class="flex gap-4 p-6 justify-between">
+<div class="flex items-start gap-5">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/20 shrink-0 size-12">
+<span class="material-symbols-outlined text-2xl">rocket_launch</span>
+</div>
+<div class="flex flex-1 flex-col justify-center gap-2">
+<p class="text-[#111518] dark:text-white text-lg font-bold leading-normal">誕生秘話 (Birth Story)</p>
+<p class="text-[#5f778c] dark:text-gray-400 text-sm font-normal leading-relaxed">スティッチは、悪の天才科学者ジャンバ・ジュキーバ博士によって作られた、遺伝子実験の試作品626号です。銀河連邦から追われる身となり、地球のハワイ・カウイ島に不時着しました。</p>
+<p class="text-[#5f778c] dark:text-gray-400 text-sm font-normal leading-relaxed">当初は破壊衝動の塊でしたが、リロとの出会いを通じて、彼は「オハナ」、つまり家族の意味を学んでいきます。</p>
+</div>
+</div>
+</div>
+</div>
+<!-- ListItem: Personality -->
+<div class="bg-white dark:bg-background-dark/50 rounded-xl shadow-sm overflow-hidden">
+<div class="flex gap-4 p-6 justify-between">
+<div class="flex items-start gap-5">
+<div class="text-accent-pink flex items-center justify-center rounded-lg bg-accent-pink/20 shrink-0 size-12">
+<span class="material-symbols-outlined text-2xl">favorite</span>
+</div>
+<div class="flex flex-1 flex-col justify-center gap-2">
+<p class="text-[#111518] dark:text-white text-lg font-bold leading-normal">性格 (Personality)</p>
+<p class="text-[#5f778c] dark:text-gray-400 text-sm font-normal leading-relaxed">スティッチはいたずら好きで破壊的な一面と、愛情深く忠実な一面を併せ持っています。リロや家族を守るためには、どんな危険にも立ち向かう勇敢さを持っています。</p>
+<p class="text-[#5f778c] dark:text-gray-400 text-sm font-normal leading-relaxed">最初は自分のことしか考えていませんでしたが、リロとの生活の中で、他者を思いやる心や優しさを身につけていきました。</p>
+</div>
+</div>
+</div>
+</div>
+<!-- SectionHeader & Grid: Abilities & Traits -->
+<div class="bg-white dark:bg-background-dark/50 rounded-xl shadow-sm overflow-hidden">
+<div class="p-6">
+<div class="flex items-center gap-5 mb-4">
+<div class="text-accent-red flex items-center justify-center rounded-lg bg-accent-red/20 shrink-0 size-12">
+<span class="material-symbols-outlined text-2xl">bolt</span>
+</div>
+<h3 class="text-[#111518] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">特技や特徴 (Abilities &amp; Traits)</h3>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="flex items-center gap-3 p-3 rounded-lg bg-background-light dark:bg-background-dark">
+<span class="material-symbols-outlined text-primary text-xl">fitness_center</span>
+<p class="text-[#111518] dark:text-gray-300 text-sm font-medium">Super Strength</p>
+</div>
+<div class="flex items-center gap-3 p-3 rounded-lg bg-background-light dark:bg-background-dark">
+<span class="material-symbols-outlined text-primary text-xl">psychology</span>
+<p class="text-[#111518] dark:text-gray-300 text-sm font-medium">Super Intelligence</p>
+</div>
+<div class="flex items-center gap-3 p-3 rounded-lg bg-background-light dark:bg-background-dark">
+<span class="material-symbols-outlined text-primary text-xl">height</span>
+<p class="text-[#111518] dark:text-gray-300 text-sm font-medium">Wall Climbing</p>
+</div>
+<div class="flex items-center gap-3 p-3 rounded-lg bg-background-light dark:bg-background-dark">
+<span class="material-symbols-outlined text-primary text-xl">shield</span>
+<p class="text-[#111518] dark:text-gray-300 text-sm font-medium">Bulletproof</p>
+</div>
+<div class="flex items-center gap-3 p-3 rounded-lg bg-background-light dark:bg-background-dark">
+<span class="material-symbols-outlined text-primary text-xl">nightlight</span>
+<p class="text-[#111518] dark:text-gray-300 text-sm font-medium">Night Vision</p>
+</div>
+<div class="flex items-center gap-3 p-3 rounded-lg bg-background-light dark:bg-background-dark">
+<span class="material-symbols-outlined text-primary text-xl">more_up</span>
+<p class="text-[#111518] dark:text-gray-300 text-sm font-medium">Extra Arms &amp; Antennae</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column -->
+<div class="lg:col-span-1 flex flex-col gap-8">
+<!-- Quick Facts Card -->
+<div class="bg-white dark:bg-background-dark/50 rounded-xl shadow-sm p-6">
+<h3 class="text-[#111518] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] mb-4">Quick Facts</h3>
+<ul class="space-y-3 text-sm">
+<li class="flex justify-between items-center"><span class="font-medium text-gray-500 dark:text-gray-400">Experiment Number:</span> <span class="font-bold text-gray-800 dark:text-white">626</span></li>
+<li class="flex justify-between items-center"><span class="font-medium text-gray-500 dark:text-gray-400">True Name:</span> <span class="font-bold text-gray-800 dark:text-white">Stitch</span></li>
+<li class="flex justify-between items-center"><span class="font-medium text-gray-500 dark:text-gray-400">Creator:</span> <span class="font-bold text-gray-800 dark:text-white">Dr. Jumba Jookiba</span></li>
+<li class="flex justify-between items-center"><span class="font-medium text-gray-500 dark:text-gray-400">Key Weakness:</span> <span class="font-bold text-gray-800 dark:text-white">Water</span></li>
+<li class="border-t border-gray-200 dark:border-gray-700 my-2"></li>
+<li class="text-center italic text-primary font-semibold">'Ohana means family.</li>
+</ul>
+</div>
+<!-- Image Gallery -->
+<div class="bg-white dark:bg-background-dark/50 rounded-xl shadow-sm p-6">
+<h3 class="text-[#111518] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] mb-4">Gallery</h3>
+<div class="grid grid-cols-2 gap-3">
+<img alt="Stitch smiling mischievously" class="aspect-square w-full rounded-lg object-cover" data-alt="Stitch smiling mischievously" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3dMXXrjG_IGFVRG718Vp6ZaDjZQYFYtSJ1uE1UyT-YmizIhPTMFUjg7hcxOESVTkk4DuQN7CW6VLJVELiLBkwL9KsqtP3Jy0yMkpH6TecqlvhXmWC99dWj7OM2LDV8miPQq-PYbc9yozqDWbh-iIjz4VpMZdgCoJZHqVtc8vFdipjBnDo6-tdNqjZE5wVkVxpfLm0j9efKINf4-l-NGFni2vSbJK74Hjof0pMFdqn8eamIgiuyNnf9ZZxtwXELDnWVhw75WZdc77f"/>
+<img alt="Stitch looking thoughtful" class="aspect-square w-full rounded-lg object-cover" data-alt="Stitch looking thoughtful" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHnOUO49AqButlP2EE1wpIyWvYmYXTDieEh2IXTWaHSNZpeK3bv3awN0t9_tllXDa8Cf-D7KVapkLNCzi533J4xZxo564d9KKh3GApKqt9x2GaCFs9Fkrq9qX4o2caLuHoVjmdHX_7YQb0B5zlvW_7GmkFhe1YUTf9n160lZioLZbBamxrp3sRC0zkxiRLzZDb5B-7IGFBiP-bBhEd1EsX9puV0sJtz-X6LBwLr-UpqwiRjLYjuB3erZLPcHBuxDCkMVVIGXDOHVjf"/>
+<img alt="Stitch acting cute and fluffy" class="aspect-square w-full rounded-lg object-cover" data-alt="Stitch acting cute and fluffy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDE9F4mXW_PLwHiKYT97I6DAhrhXMVR1uf8o9cuO9JHrpsAqo1yBdu2JAzBshn9B3ZF6zXmspW2XwrBTQr1XiRHBcKlhN0x8FetEKqbDHpsxOfI21Zhs-e5tBt43cprUW9YAVj8fzZLrpO3NVRbB9wcLI7XzxN1j2qHMQLsqUtyvdNuQO9-DXGdje06AoJRY6RRA2YbCm-Vs_j1WpkYI9JXEU4DHnMR3n-i5JtU8Zy1IODvKsM9_6FBQJHj9_xRibZD3z46EvDcCqz0"/>
+<img alt="A close-up of Stitch's face" class="aspect-square w-full rounded-lg object-cover" data-alt="A close-up of Stitch's face" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhynZ2Ird8xpwoE0UtZpuJY6q7SluGMuPz-t_4qh7jbAqq_32UeKiHmJ8cDKbdIaH39WCwvQeMsWXE1KtNb4NLHsevWlod47gFq4vJt4P51TG9SIKHCY1BdrHxhBWJhW8ymW6taNpBAnx4PGTtoX3dyJnivKZXMPvucD7nAlIhHNkNcCnDrOUH-6jcqTe2MdPMaCGNBHTxLpPv3H9rC_E4U11zMQBwza6h8Q-KaAHrv-6euqkqtZqawk-V4L7vqAHYsuPv_8w3LgZL"/>
+</div>
+</div>
+</div>
+</div>
+<!-- Call to Action -->
+<div class="bg-primary/10 dark:bg-primary/20 rounded-xl p-8 mt-8 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+<div>
+<h2 class="text-2xl font-bold text-primary dark:text-white mb-1">Discover more about Stitch's adventures!</h2>
+<p class="text-gray-600 dark:text-gray-300">Explore his movies, TV shows, and official merchandise.</p>
+</div>
+<div class="flex flex-col sm:flex-row gap-4 shrink-0">
+<button class="flex min-w-[160px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-6 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:opacity-90 transition-opacity">
+<span class="truncate">See Movies &amp; Shows</span>
+</button>
+<button class="flex min-w-[160px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-6 bg-accent-pink text-white text-sm font-bold leading-normal tracking-[0.015em] hover:opacity-90 transition-opacity">
+<span class="truncate">Shop Merchandise</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-white dark:bg-background-dark/50 mt-12 border-t border-gray-200 dark:border-gray-700">
+<div class="max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-sm text-gray-500 dark:text-gray-400">© 2024 Stitch Fan Site. All Rights Reserved.</p>
+<div class="flex space-x-6">
+<a class="text-gray-400 hover:text-primary dark:hover:text-primary transition-colors" href="#">Twitter</a>
+<a class="text-gray-400 hover:text-primary dark:hover:text-primary transition-colors" href="#">Instagram</a>
+<a class="text-gray-400 hover:text-primary dark:hover:text-primary transition-colors" href="#">Facebook</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ja"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Stitch Fan Hub - A Fun Fan Site for Stitch</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#007BFF",
+                        "background-light": "#f5f7f8",
+                        "background-dark": "#0f1a23",
+                        "accent-pink": "#FF69B4",
+                        "accent-red": "#E63946"
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200/80 dark:border-gray-800/80 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm px-4 md:px-10 py-3">
+<div class="flex items-center gap-4 text-gray-900 dark:text-white">
+<div class="size-8 text-primary">
+<svg fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm3.5 12c-1.38 0-2.5-1.12-2.5-2.5S14.12 9 15.5 9s2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5zm-7 0c-1.38 0-2.5-1.12-2.5-2.5S7.12 9 8.5 9s2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5zM12 18c-3.1 0-5.78-1.78-7.14-4.39.11-.21.24-.41.38-.61C6.27 11.41 8.91 10 12 10s5.73 1.41 6.76 3c.14.2.27.4.38.61C17.78 16.22 15.1 18 12 18z"></path>
+</svg>
+</div>
+<h2 class="text-gray-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Stitch Fan Hub</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-9">
+<a class="text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary" href="#">Profile</a>
+<a class="text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary" href="#">Works</a>
+<a class="text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary" href="#">Merchandise</a>
+<a class="text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary" href="#">Gallery</a>
+<a class="text-gray-800 dark:text-gray-200 text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary" href="#">News</a>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 transition-colors">
+<span class="truncate">Sign Up</span>
+</button>
+</div>
+<button class="md:hidden flex items-center justify-center rounded-lg h-10 w-10 bg-gray-200/50 dark:bg-gray-800/50 text-gray-800 dark:text-gray-200">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</header>
+<main class="flex-1 px-4 md:px-10 py-5">
+<div class="layout-content-container flex flex-col max-w-5xl mx-auto flex-1">
+<!-- HeroSection -->
+<div class="@container mb-12">
+<div class="@[480px]:p-4">
+<div class="flex min-h-[480px] flex-col gap-6 bg-cover bg-center bg-no-repeat @[480px]:gap-8 @[480px]:rounded-xl items-center justify-center p-4" data-alt="A playful image of Stitch against a tropical Hawaiian background" style='background-image: linear-gradient(rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.5) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDoNWJBT3tzwO_Ln3T_BhQo1rZCGLqf0j_2bD19bjvZ2YFtjyl4y89jEXSOSLsP15HkFk05KVKAq77f_fOsLLKmEURb3IBZqCJsKqQ_NWb3TYPOX4EaxrB-jRVupnCVhKwdiKwEaAWtoiGLKCeXa6HvoTE8Oj3VF9PNK_R0oTa0w0yoP4FwV_b1kqEqpFJH8LAct7lcz1r5q2J0_yfE2mpgDPy4sCr0edj-5lEGO8ESV3TQ2X32MrYjk-L0gfsSPvxc6lBlueFCVKb9");'>
+<div class="flex flex-col gap-2 text-center">
+<h1 class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em]">Welcome to the Ultimate Stitch Fan Hub!</h1>
+<h2 class="text-white text-sm font-normal leading-normal @[480px]:text-base @[480px]:font-normal @[480px]:leading-normal">Your one-stop destination for everything about Experiment 626, from his chaotic adventures to the cutest merchandise.</h2>
+</div>
+<div class="flex-wrap gap-3 flex justify-center">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-10 px-4 @[480px]:h-12 @[480px]:px-5 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] @[480px]:text-base @[480px]:font-bold @[480px]:leading-normal @[480px]:tracking-[0.015em] hover:bg-opacity-90 transition-colors">
+<span class="truncate">Explore Works</span>
+</button>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-10 px-4 @[480px]:h-12 @[480px]:px-5 bg-accent-pink text-white text-sm font-bold leading-normal tracking-[0.015em] @[480px]:text-base @[480px]:font-bold @[480px]:leading-normal @[480px]:tracking-[0.015em] hover:bg-opacity-90 transition-colors">
+<span class="truncate">Browse Merch</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Stitch Profile Card -->
+<div class="mb-12">
+<div class="p-4">
+<div class="flex flex-col md:flex-row items-stretch justify-between gap-8 rounded-xl bg-white dark:bg-background-dark/50 p-6 shadow-[0_4px_12px_rgba(0,0,0,0.05)] dark:shadow-[0_4px_12px_rgba(0,0,0,0.2)]">
+<div class="w-full md:w-1/3 bg-center bg-no-repeat aspect-square md:aspect-auto bg-cover rounded-xl" data-alt="A cute and friendly image of Stitch smiling" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAzYEDv7efbKYlXTsGJqv_jTLJg1FCJfAZkC_eVvSb8ZvFAvDKaMDUjGHm-DgxVtuvoX35VQhjuL6z1RP80rOM2GeVqmoWnCBnRZiBeczfDftWINCf2QTA5pZc5p0jHx7egnDIn7XoxYeqZeL4X0QNg-O04Cs-vLgveDImxqkkseRH3D2XAvywZcBNUjn_Xi-ZJ9-sID9quabHknpJGKY1nblFqGDFm6Rx3VBkF0gMmFIctg_Ck1bzNgxdz1I8lPfeZNKPlJUrnwZPi");'></div>
+<div class="flex flex-1 flex-col gap-4 justify-center">
+<div class="flex flex-col gap-2">
+<h2 class="text-gray-500 dark:text-gray-400 text-sm font-bold uppercase">Meet The Alien</h2>
+<p class="text-gray-900 dark:text-white text-2xl md:text-3xl font-bold leading-tight">Stitch (Experiment 626)</p>
+<p class="text-gray-600 dark:text-gray-300 text-base font-normal leading-normal">A genetically-engineered, extraterrestrial lifeform resembling a blue koala. Initially created for chaos, Stitch discovers the true meaning of family, or 'Ohana', with his human friend, Lilo.</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 flex-row-reverse bg-primary/10 dark:bg-primary/20 text-primary text-sm font-bold leading-normal w-fit hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors group">
+<span class="truncate">Learn more about Stitch</span>
+<span class="material-symbols-outlined ml-2 transition-transform group-hover:translate-x-1">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- SectionHeader -->
+<h2 class="text-gray-900 dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5 mb-4">Latest Updates &amp; News</h2>
+<!-- News Cards Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 px-4 mb-12">
+<!-- News Card 1 -->
+<div class="flex flex-col rounded-xl bg-white dark:bg-background-dark/50 shadow-[0_4px_12px_rgba(0,0,0,0.05)] dark:shadow-[0_4px_12px_rgba(0,0,0,0.2)] overflow-hidden group">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" data-alt="A new Stitch Funko Pop vinyl figure" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCSMp9LIOxmFIaeEG7YNWhpktBiJ45UcB8NlbUU1Cfk3gH2dUxASGcubEKXGaglgIy59e3YRNR8bFKeU403N1YC7lNXZrxp_BuefTtaWPfg11nN9dUO8viYysBS-GUT5io1tehRPnsJtf4GyLg2lJCCyIg0wDhJAluFmMqZO8_RthMtOqPfsxv9uux3RIhbCrGTdS8KCVSqsqsQj6dmTFB1C3jXm8FGUXRiNmxe4WuztvXRITGYD1x6PQAGLGiF7tUxI5busQGaSgfO");'></div>
+<div class="p-5 flex flex-col flex-1">
+<p class="text-accent-pink text-xs font-bold uppercase mb-1">Merchandise</p>
+<h3 class="text-gray-900 dark:text-white text-lg font-bold leading-tight flex-1">New Summer Stitch Collection Arrives!</h3>
+<p class="text-gray-600 dark:text-gray-300 text-sm font-normal leading-normal mt-2 mb-4">Check out the latest summer-themed plushies, apparel, and accessories featuring our favorite blue alien.</p>
+<a class="text-primary text-sm font-bold hover:underline" href="#">Read More →</a>
+</div>
+</div>
+<!-- News Card 2 -->
+<div class="flex flex-col rounded-xl bg-white dark:bg-background-dark/50 shadow-[0_4px_12px_rgba(0,0,0,0.05)] dark:shadow-[0_4px_12px_rgba(0,0,0,0.2)] overflow-hidden group">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" data-alt="Screenshot from the Lilo &amp; Stitch movie" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC-_AO26JBOXNKd6JZI0TWR-xMPPYBkjpIXGjRiw8p1FtJfVZFhg1UYKmU3LbGq1hQHQqUjKsIBAG4E6-sYIO68f-Mc1tQA4UJRf4bXfxGdLP5RHIOJH9W2fxJQFOtRcVyCmIfBuKvsa3B7fUIUoiw7_XztIARncCrWmHUlQMplgn5RFvR8u3lsef2B9UGUdUjLHmQuZZfTSs7WR74s_YO7jdqKneHI6rjcxJqBkH1SCF9zrafmCPt8IaqWQT0KMqUSZfchMqNPlrRM");'></div>
+<div class="p-5 flex flex-col flex-1">
+<p class="text-accent-red text-xs font-bold uppercase mb-1">Movies</p>
+<h3 class="text-gray-900 dark:text-white text-lg font-bold leading-tight flex-1">Lilo &amp; Stitch Live-Action Film Updates</h3>
+<p class="text-gray-600 dark:text-gray-300 text-sm font-normal leading-normal mt-2 mb-4">The latest casting news and production details for the upcoming live-action adaptation. Who's playing who?</p>
+<a class="text-primary text-sm font-bold hover:underline" href="#">Read More →</a>
+</div>
+</div>
+<!-- News Card 3 -->
+<div class="flex flex-col rounded-xl bg-white dark:bg-background-dark/50 shadow-[0_4px_12px_rgba(0,0,0,0.05)] dark:shadow-[0_4px_12px_rgba(0,0,0,0.2)] overflow-hidden group">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" data-alt="Stitch themed fan art" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCc7dZof_resUad1-MdrEjB52f9l-GYVqBzrbr7VXda2K_B0YTqyw_satykd_dzISRa500yrpKNRdAhWkA9hc-nTpIyYEWGGgGCoKZWp9-Rc-a-0sc7Kme7FhsGNybuqyAXjsFQv7ivBpaP_PpHehjWIAktAM5BWFHR-whbenO2J1IjpBZnc-dLUIXSdYQqhn3iC_EII7BGMNshIR0bYztljhqU8IpWghjjQsOqFLhdS2qG9CbjTE6sEHdPtqB07msF3nZYCMxq-q0i");'></div>
+<div class="p-5 flex flex-col flex-1">
+<p class="text-primary text-xs font-bold uppercase mb-1">Community</p>
+<h3 class="text-gray-900 dark:text-white text-lg font-bold leading-tight flex-1">Fan Art Showcase: June Highlights</h3>
+<p class="text-gray-600 dark:text-gray-300 text-sm font-normal leading-normal mt-2 mb-4">We're featuring our favorite fan creations from this month. See the amazing talent in the Stitch community!</p>
+<a class="text-primary text-sm font-bold hover:underline" href="#">Read More →</a>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-gray-800 dark:bg-black/50 text-gray-300">
+<div class="max-w-5xl mx-auto px-4 md:px-10 py-8">
+<div class="flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-sm">© 2024 Stitch Fan Hub. All rights reserved. Not affiliated with Disney.</p>
+<div class="flex gap-4">
+<!-- Social Media Icons (placeholders) -->
+<a class="hover:text-primary transition-colors" href="#">
+<svg aria-hidden="true" class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" fill-rule="evenodd"></path></svg>
+</a>
+<a class="hover:text-primary transition-colors" href="#">
+<svg aria-hidden="true" class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24"><path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.71v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84"></path></svg>
+</a>
+<a class="hover:text-primary transition-colors" href="#">
+<svg aria-hidden="true" class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.024.06 1.378.06 3.808s-.012 2.784-.06 3.808c-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.024.048-1.378.06-3.808.06s-2.784-.013-3.808-.06c-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.048-1.024-.06-1.378-.06-3.808s.012-2.784.06-3.808c.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 016.345 2.525c.636-.247 1.363-.416 2.427-.465C9.795 2.013 10.148 2 12.315 2zm-1.161 4.573a.75.75 0 01.75-.75h1.5a.75.75 0 010 1.5h-1.5a.75.75 0 01-.75-.75zM10.25 12a1.75 1.75 0 113.5 0 1.75 1.75 0 01-3.5 0zM12 15.75a3.75 3.75 0 100-7.5 3.75 3.75 0 000 7.5z" fill-rule="evenodd"></path></svg>
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</body></html>
